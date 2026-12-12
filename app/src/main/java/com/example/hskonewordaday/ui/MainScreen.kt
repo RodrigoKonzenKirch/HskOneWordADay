@@ -256,3 +256,40 @@ fun WordItemPreview() {
     )
     WordItem(word = sampleWord)
 }
+
+@Preview(showBackground = true)
+@Composable
+fun WordListPreview() {
+    val sampleWords = listOf(
+        ChineseWordEntity(
+            id = 1,
+            hskLevel = "HSK 1",
+            chineseSimplified = "你好",
+            chineseTraditional = "你好",
+            pronunciationSymbol = "nǐ hǎo",
+            pronunciationNumber = "ni3 hao3",
+            meaning = "hello"
+        ),
+        ChineseWordEntity(
+            id = 2,
+            hskLevel = "HSK 1",
+            chineseSimplified = "谢谢",
+            chineseTraditional = "謝謝",
+            pronunciationSymbol = "xiè xie",
+            pronunciationNumber = "xie4 xie5",
+            meaning = "thank you"
+        ),
+        ChineseWordEntity(
+            id = 3,
+            hskLevel = "HSK 2",
+            chineseSimplified = "学习",
+            chineseTraditional = "學習",
+            pronunciationSymbol = "xué xí",
+            pronunciationNumber = "xue2 xi2",
+            meaning = "to study; to learn"
+        )
+    )
+    HSKOneWordADayTheme {
+        WordList(words = sampleWords)
+    }
+}
