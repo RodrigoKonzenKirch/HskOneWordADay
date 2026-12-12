@@ -103,6 +103,14 @@ private fun MyContent(
                 ),
             modifier = GlanceModifier.padding(12.dp)
         )
+        // HSK Level
+        Text(
+            text = hanzi.hskLevel,
+            style = TextStyle(
+                color = ColorProvider(color = Color.White),
+            ),
+            modifier = GlanceModifier.padding(12.dp)
+        )
         // Meaning
         Text(
             text = hanzi.meaning,
