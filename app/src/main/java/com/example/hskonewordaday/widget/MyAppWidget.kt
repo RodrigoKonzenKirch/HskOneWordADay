@@ -1,5 +1,6 @@
 package com.example.hskonewordaday.widget
 
+import android.annotation.SuppressLint
 import android.content.Context
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -75,6 +76,7 @@ fun GlanceContent(
     )
 }
 
+@SuppressLint("RestrictedApi")
 @Composable
 private fun MyContent(
     hanzi: ChineseWordEntity,
